@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="闫鑫明的数据分析作品集，包含 SQL、Python、MySQL 与 Power BI 项目。">
+  <title>闫鑫明 | 数据分析作品集</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">YAN XINMING <span>/ DATA ANALYTICS</span></a>
+    <nav>
+      <a href="#projects">项目</a>
+      <a href="#method">方法</a>
+      <a href="#toolchain">工具</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">DATA ANALYTICS PORTFOLIO</p>
+        <h1>用数据回答问题，<br>让结论可以被复核。</h1>
+        <p class="lead">数学与应用数学本科在读，面向数据分析实习方向。使用 SQL、Python/Pandas、MySQL 和 Power BI 完成从数据清洗、指标定义到可视化交付的完整流程。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">查看四个项目</a>
+          <a class="button secondary" href="projects/04-ecommerce-customer-behavior/reports/project-report.pdf">阅读电商报告</a>
+        </div>
+        <p class="meta">广州 · 数据分析实习方向 · 4 个完整案例</p>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-label">FEATURED PROJECT</div>
+        <h2>客户消费行为分析</h2>
+        <p>3,900 名零售客户 · Python 清洗 · MySQL 查询 · Power BI 仪表板</p>
+        <div class="metric-row">
+          <div><strong>233,081</strong><span>销售额 / USD</span></div>
+          <div><strong>44.7%</strong><span>Clothing 收入占比</span></div>
+          <div><strong>59.76</strong><span>平均客单价</span></div>
+        </div>
+        <a href="projects/04-ecommerce-customer-behavior/README.md">查看项目详情 →</a>
+      </div>
+    </section>
+
+    <section class="dashboard-feature">
+      <div class="section-heading">
+        <p class="eyebrow">POWER BI DELIVERABLE</p>
+        <h2>客户行为仪表板</h2>
+        <p>首页总览保留订阅、性别、品类和配送筛选，提供客户数、平均消费与评分三个 KPI。</p>
+      </div>
+      <a class="dashboard-frame" href="projects/04-ecommerce-customer-behavior/powerbi/customer-behavior-dashboard.pdf">
+        <img src="assets/customer-behavior-dashboard.png" alt="Power BI 客户行为仪表板">
+      </a>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>项目</h2>
+        <p>每个案例都保留了问题、方法、结果和可复现文件。</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="card-top"><span>01</span><span>PYTHON · MYSQL · POWER BI</span></div>
+          <img src="assets/visuals/ecommerce-category-revenue.png" alt="各品类收入">
+          <h3>电商客户消费行为分析</h3>
+          <p>从 3,900 条客户记录出发，分析品类、性别、年龄、订阅和复购差异。</p>
+          <ul>
+            <li>Clothing 收入 104,264 美元，占全部收入 44.7%</li>
+            <li>男性客户贡献 67.7% 的收入</li>
+            <li>订阅与非订阅客户的平均消费仅相差 0.38 美元</li>
+          </ul>
+          <div class="card-links">
+            <a href="projects/04-ecommerce-customer-behavior/README.md">案例说明</a>
+            <a href="projects/04-ecommerce-customer-behavior/powerbi/customer-behavior-dashboard.pdf">看板 PDF</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top"><span>02</span><span>SQL · POSTGRESQL</span></div>
+          <img src="assets/visuals/danny-customer-spend.png" alt="Danny's Diner 客户消费">
+          <h3>Danny's Diner 餐厅分析</h3>
+          <p>用多层查询还原客户价值、到店天数、商品偏好与会员积分规则。</p>
+          <ul>
+            <li>总销售额 186 美元，Ramen 销量 8 份</li>
+            <li>客户 A 消费 76 美元，占总销售额 40.9%</li>
+            <li>保留同日并列购买，不强行制造唯一排名</li>
+          </ul>
+          <div class="card-links">
+            <a href="projects/01-dannys-diner/README.md">案例说明</a>
+            <a href="projects/01-dannys-diner/sql/queries-postgresql.sql">SQL 文件</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top"><span>03</span><span>DATA CLEANING · MYSQL</span></div>
+          <img src="assets/visuals/pizza-runner-orders.png" alt="Pizza Runner 骑手成功订单">
+          <h3>Pizza Runner 配送运营</h3>
+          <p>清洗距离和时长字段，按订单、披萨和配料三个粒度重建配送指标。</p>
+          <ul>
+            <li>10 个订单，成功送达 8 单、12 份披萨</li>
+            <li>送达商品收入 138 美元，扣除里程成本后为 94.44 美元</li>
+            <li>发现订单 8 的 93.6 km/h 异常速度</li>
+          </ul>
+          <div class="card-links">
+            <a href="projects/02-pizza-runner/README.md">案例说明</a>
+            <a href="projects/02-pizza-runner/reports/project-report.pdf">项目报告</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top"><span>04</span><span>EVENT MODELING · MYSQL</span></div>
+          <img src="assets/visuals/foodie-plan-snapshot.png" alt="Foodie-Fi 2020 年末计划快照">
+          <h3>Foodie-Fi 订阅增长</h3>
+          <p>从事件型订阅记录还原客户在指定日期的计划状态、流失和年度升级路径。</p>
+          <ul>
+            <li>1,000 名客户、2,650 条订阅事件</li>
+            <li>累计流失 307 人，试用后立即流失 92 人</li>
+            <li>年度升级平均等待 104.62 天</li>
+          </ul>
+          <div class="card-links">
+            <a href="projects/03-foodie-fi/README.md">案例说明</a>
+            <a href="projects/03-foodie-fi/reports/project-report.pdf">项目报告</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="method" class="method-section">
+      <div class="section-heading">
+        <p class="eyebrow">WORKING PRINCIPLES</p>
+        <h2>分析方法</h2>
+      </div>
+      <div class="method-grid">
+        <div><span>01</span><h3>定义问题与粒度</h3><p>先确认一行数据代表客户、订单还是披萨，再决定聚合方式。</p></div>
+        <div><span>02</span><h3>检查数据质量</h3><p>检查缺失、重复、单位混用、时间覆盖和一对多重复计数风险。</p></div>
+        <div><span>03</span><h3>写清指标口径</h3><p>保留分母、时间窗、过滤条件和升级规则，避免同名指标含义漂移。</p></div>
+        <div><span>04</span><h3>复算关键结果</h3><p>用第二套查询或 Python 验证总额、客户数和比例，确认结论可复现。</p></div>
+        <div><span>05</span><h3>交付结论与限制</h3><p>图表服务业务判断，同时说明样本量、缺失字段和不能推导的结果。</p></div>
+      </div>
+    </section>
+
+    <section id="toolchain" class="toolchain-section">
+      <div>
+        <p class="eyebrow">TOOLCHAIN</p>
+        <h2>从分析环境到交付</h2>
+      </div>
+      <div class="tools">
+        <div><strong>PyCharm</strong><span>Python 数据读取、清洗、探索与 Notebook</span></div>
+        <div><strong>Navicat / MySQL</strong><span>建表、查询、窗口函数与指标复核</span></div>
+        <div><strong>Power BI</strong><span>数据连接、交互筛选、仪表板与 PDF 导出</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>闫鑫明</strong><span>数据驱动的问题解决者</span></div>
+    <p>SQL · Python · MySQL · Power BI</p>
+  </footer>
+</body>
+</html>
+
