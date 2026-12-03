@@ -10,5 +10,6 @@ WITH order_revenue AS (
     GROUP BY ro.order_id, ro.distance
 )
 SELECT
-    ROUND(SUM(pizza_revenue) - SUM(distance) * 0.30, 2) AS net_revenue
+    ROUND(SUM(pizza_revenue) - SUM(distance) * 0.30, 2)
+        AS revenue_after_runner_cost
 FROM order_revenue;

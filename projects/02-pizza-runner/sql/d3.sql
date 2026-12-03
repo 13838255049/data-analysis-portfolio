@@ -1,5 +1,6 @@
--- This DDL/DML is part of the answer only;
--- it has not been executed by the assistant.
+-- SIMULATED DEMO DATA ONLY
+-- The original Pizza Runner data has no rider-rating field.
+-- This table and its values are a portfolio extension, not real customer feedback.
 DROP TABLE IF EXISTS runner_ratings;
 
 CREATE TABLE runner_ratings (

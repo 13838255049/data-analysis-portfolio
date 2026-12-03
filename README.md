@@ -8,10 +8,10 @@
 
 | 项目 | 业务问题 | 主要工具 | 核心结果 |
 |---|---|---|---|
-| [电商客户消费行为](projects/04-ecommerce-customer-behavior/README.md) | 哪些客群和品类贡献收入？订阅是否代表更高客单价？ | Python/Pandas、MySQL、Power BI | 3,900 名客户；销售额 233,081 美元；Clothing 贡献 44.7% |
-| [Danny's Diner 餐厅分析](projects/01-dannys-diner/README.md) | 客户消费、频次、商品偏好和会员计划如何变化？ | PostgreSQL、窗口函数、Power BI 辅助可视化 | 总销售额 186 美元；Ramen 销量 8 份；识别高价值与高频客户 |
-| [Pizza Runner 配送运营](projects/02-pizza-runner/README.md) | 配送异常、骑手效率、配料成本和收入如何测算？ | MySQL 数据清洗、CTE、窗口函数 | 10 单、14 份披萨；成功送达 8 单；净收入 94.44 美元 |
-| [Foodie-Fi 订阅增长](projects/03-foodie-fi/README.md) | 客户如何从试用到付费、升级或流失？ | MySQL 事件建模、窗口函数、支付模型 | 1,000 名客户；累计流失率 30.7%；年度升级平均等待 104.62 天 |
+| [电商客户消费行为](projects/04-ecommerce-customer-behavior/README.md) | 哪些客群和品类贡献收入？订阅是否代表更高平均消费？ | Python/Pandas、MySQL、Power BI | 3,900 名客户；销售额 233,081 美元；Clothing 贡献 44.7% |
+| [Danny's Diner 餐厅分析](projects/01-dannys-diner/README.md) | 客户消费、频次、商品偏好和会员计划如何变化？ | PostgreSQL、窗口函数、Power BI 辅助可视化 | 总销售额 186 美元；Ramen 销量 8 份；客户 A 为 3 人样本内最高消费客户 |
+| [Pizza Runner 配送运营](projects/02-pizza-runner/README.md) | 配送异常、骑手效率、配料成本和收入如何测算？ | MySQL 数据清洗、CTE、窗口函数 | 10 单、14 份披萨；成功送达 8 单；商品收入扣里程成本后剩余 94.44 美元 |
+| [Foodie-Fi 订阅增长](projects/03-foodie-fi/README.md) | 客户如何从试用到付费、升级或流失？ | MySQL 事件建模、窗口函数、支付模型 | 1,000 名客户；事件期曾流失率 30.7%；年度升级平均等待 104.62 天 |
 
 ## 工具链
 
